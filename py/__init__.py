@@ -10,6 +10,5 @@ NODE_CLASS_MAPPINGS = {
     'Video Extend': VideoExtendNode,
     'Lip Sync': LipSyncNode,
     'Lip Sync Text Input': LipSyncTextInputNode,
-    'Lip Sync Audio Input': LipSyncAudioInputNode,
     'Effects': EffectNode
 }
